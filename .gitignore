@@ -1,0 +1,6 @@
+.build/
+.build-helper-awahelper
+*.app
+.DS_Store
+helper/awahelper
+.local-build-env
